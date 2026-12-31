@@ -1,0 +1,7 @@
+name: PaleSelection
+version: 1.0.0
+main: ru.paledesire.paleselection.PaleSelection
+api-version: '26.3'
+depend: [WorldEdit]
+author: SunShinesss00
+description: Private red particle outline for WorldEdit selections.
